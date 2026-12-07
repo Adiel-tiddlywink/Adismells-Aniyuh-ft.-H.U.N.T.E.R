@@ -83,7 +83,7 @@ menu:
             alpha 0.0
             linear 0.5 alpha 1.0
 
-h "Oops... wrong file."
+h "Oops... heh... wrong file."
 hide verityewwwww
 
 # keeps game from closing
