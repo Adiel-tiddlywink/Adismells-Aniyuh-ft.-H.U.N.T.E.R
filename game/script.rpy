@@ -1,5 +1,5 @@
 ﻿# The script of the game goes in this file.
-
+#adiel was here
 # The game starts here.
 
 label start:
