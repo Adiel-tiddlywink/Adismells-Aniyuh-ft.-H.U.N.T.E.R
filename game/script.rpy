@@ -74,7 +74,7 @@ menu:
     "What's happening in 'town'?":
         h ""
 
-    "Verity?":
+    "Verity?..":
         window hide
         show verityewwwww:
             xpos 0.0
