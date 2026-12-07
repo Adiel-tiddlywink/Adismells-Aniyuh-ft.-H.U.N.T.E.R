@@ -28,7 +28,7 @@ h "Say it into your microphone!"
     
     
 scene bg room_quiet
-# name input
+# name inputt
 $ user = renpy.input("LISTENING...",exclude="0123456789!@#$%^&*()_+-=|;':\",./<>?")
     # If the player left it completely blank, set it to Vanessa
 if not user:
